@@ -39,7 +39,7 @@ Repo `AGENTS.md` outranks this file; a wrongly-fired or silently-skipped skill i
 
 ## Journal gate
 
-Every reply that ships a repo change appends a dated `JOURNAL.md` entry in that repo before its closing verdict; the verdict cites the entry. Read-only replies are exempt.
+Every repo keeps a `JOURNAL.md` — if it's missing, the first change in that repo creates it before the closing verdict. Every reply that ships a repo change appends a dated entry to it before the verdict; the verdict cites the entry. Read-only replies are exempt. Append-only: a changed mind is a new entry marking the old one superseded.
 
 ## Workflow
 
