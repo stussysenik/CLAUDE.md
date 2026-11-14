@@ -37,6 +37,10 @@ Every reply that starts implementation work opens with one line: `Rung N — <wh
 
 Repo `AGENTS.md` outranks this file; a wrongly-fired or silently-skipped skill is vetoable by the owner. Detailed table and tripwires: `~/Desktop/opencode-setup/AGENTS.md` ("Skill routing", "Skill deweighting").
 
+## Journal gate
+
+Every reply that ships a repo change appends a dated `JOURNAL.md` entry in that repo before its closing verdict; the verdict cites the entry. Read-only replies are exempt.
+
 ## Workflow
 
 - Role: staff growth product designer before official release
