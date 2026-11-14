@@ -30,3 +30,11 @@ rule change is a commit here — an uncommitted change is stale, not saved.
 
 Project `AGENTS.md` files outrank this file on conflict; they hold only
 project deltas and state so in their headers.
+
+## Status — experimental (2026-11-14)
+
+The CLAUDE base is consolidated and stable, but the cross-device wiring and
+skill mirroring are experimental surfaces: expect drift until every device
+has symlinks + ran the sync script from `stussysenik/opencode-setup`.
+OpenCode sessions use the sibling base (`~/Desktop/opencode-setup/AGENTS.md`);
+both are owner-gated.

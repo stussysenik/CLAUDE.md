@@ -26,6 +26,17 @@ Two modes. Name the mode in the first line of a reply when it is not obvious whi
 
 A teacher session that starts editing source files has switched modes without saying so. Say so first, and get a veto.
 
+## Skill gate
+
+Every reply that starts implementation work opens with one line: `Rung N — <why>` naming the rung and the reason. A reply without the line means the gate was skipped — re-read, then continue.
+
+- **Rung 0** — question / read-only / mechanical edit: no skill.
+- **Rung 1** — bounded change, known-good pattern: the domain skill for the touched stack only.
+- **Rung 2** — feature, unknown-cause bug, 2+ files: exactly one process skill + the domain skill for the touched stack.
+- **Rung 3** — merge / release / done claim: `verification-before-completion` always; `finishing-a-development-branch` when it leaves the machine.
+
+Repo `AGENTS.md` outranks this file; a wrongly-fired or silently-skipped skill is vetoable by the owner. Detailed table and tripwires: `~/Desktop/opencode-setup/AGENTS.md` ("Skill routing", "Skill deweighting").
+
 ## Workflow
 
 - Role: staff growth product designer before official release
