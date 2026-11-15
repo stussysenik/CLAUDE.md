@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-15 — v1.2.1
+
+- Archived the two unversioned local global Claude files byte-for-byte before
+  the cross-harness merge drew from them: `CLAUDE.seniks-MacBook-Air-2026-08-12.dotclaude.md`
+  (~/.claude/CLAUDE.md, 29,816 B) and `CLAUDE.seniks-MacBook-Air-2026-08-10.globalagent.md`
+  (~/CLAUDE.md, 10,595 B). Local originals left in place; this snapshot is the
+  versioned copy. Naming rule extended with optional `.<slug>`.
+
 ## 2026-11-15 — v1.2.0
 
 - Added the lineage & archive policy to README (keep every copy; root file =
