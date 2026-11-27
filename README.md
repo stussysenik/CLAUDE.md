@@ -1,18 +1,18 @@
-# CLAUDE.md — global rules
+# CLAUDE.md — desktop checkout
 
-The versioned rule file that every Claude Code session on this machine loads.
+A second checkout of the canonical rules file, kept with its changelog and snapshots.
 
 **Reviewed 2026-11-27** · 2026-11-14 → 2026-11-15 · 10 commits
 
-- **What it is** — one canonical markdown rules file alongside a changelog and dated archives
-- **Focus** — stopping a global rule from drifting silently across devices
-- **Learning outcome** — wire any laptop by symlinking one path, then pull to inherit newer rules
-- **Innovation** — merges carry `←` and `↔` source tags on headings, so borrowed rules name their origin
-- **Build** — 1 day, 10 commits
+- **What it is** — the markdown rules base mirrored into a case-named clone on this Desktop
+- **Focus** — preserving the exact rule text that loaded here before any merge
+- **Learning outcome** — compare two checkouts and confirm a symlink resolves to the intended copy
+- **Innovation** — archive filenames carry device and date, so a lineage is reconstructible without git archaeology
+- **Build** — 1 calendar day, 10 commits
 
 ## Screenshots / evidence
 
-No captured visual surface — rules prose; there is no product UI to photograph
+No captured visual surface — plain-text rules checkout with no rendered surface
 
 ## Run
 
@@ -24,4 +24,4 @@ git -C ~/Desktop/claude-md pull
 
 ## Details
 
-- `archive/` holds superseded roots; the root file stays the single moving frontier
+- Owner-gated edits: propose, quote the diff, wait for yes, then commit
